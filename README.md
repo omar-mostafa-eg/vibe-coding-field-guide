@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/">
-    <img src="assets/og.png" alt="Vibe Coding: a field guide. Software you describe, not type." width="900">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+      <img src="assets/header-light.svg" width="100%" alt="Vibe Coding: a field guide, by Omar Mostafa">
+    </picture>
   </a>
 </p>
 
