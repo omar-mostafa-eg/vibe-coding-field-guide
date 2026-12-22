@@ -5,10 +5,16 @@
 </p>
 
 <p align="center">
-  <img alt="stack: plain HTML, CSS and JavaScript" src="https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-2F2F37?style=flat-square&labelColor=08080B">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=08080B">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white&labelColor=08080B">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=08080B&labelColor=08080B">
+</p>
+
+<p align="center">
   <img alt="no build step" src="https://img.shields.io/badge/build-none-C8F751?style=flat-square&labelColor=08080B">
   <img alt="no dependencies" src="https://img.shields.io/badge/dependencies-none-C8F751?style=flat-square&labelColor=08080B">
   <img alt="hosted on GitHub Pages" src="https://img.shields.io/badge/hosted%20on-GitHub%20Pages-181717?style=flat-square&labelColor=08080B&logo=github&logoColor=white">
+  <img alt="last commit" src="https://img.shields.io/github/last-commit/omar-mostafa-eg/vibe-coding-field-guide?style=flat-square&labelColor=08080B&color=C8F751">
 </p>
 
 <p align="center">
@@ -18,7 +24,33 @@
 
 <p align="center">
   <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/"><b>Open the live page →</b></a>
+  &nbsp;·&nbsp; <a href="#play-the-loop">Play the loop</a>
+  &nbsp;·&nbsp; <a href="#run-it-locally">Run it locally</a>
 </p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h3>5</h3><sub>beats in the loop</sub></td>
+    <td align="center" width="25%"><h3>4</h3><sub>builds to play with</sub></td>
+    <td align="center" width="25%"><h3>1</h3><sub>beat everyone skips</sub></td>
+    <td align="center" width="25%"><h3>0</h3><sub>dependencies</sub></td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Contents
+
+- [Play the loop](#play-the-loop)
+- [How the demo works](#how-the-demo-works)
+- [The five-beat loop](#the-five-beat-loop)
+- [What's on the page](#whats-on-the-page)
+- [Screens](#screens)
+- [Run it locally](#run-it-locally)
+- [File structure](#file-structure)
+- [Credit](#credit)
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Play the loop
 
@@ -46,6 +78,30 @@ Each build offers the same two buttons, and they're the whole point of the page:
 
 The gate hint tells you what to try. The fault is findable in a click or two; that's the point being made.
 
+<img src="assets/divider.svg" width="100%" alt="">
+
+## How the demo works
+
+<p align="center">
+  <img src="assets/demo-flow.svg" alt="Flow diagram: pick a prompt, the build runs offline with no model call, the app opens, you check it at beat four where one planted fault is waiting, and then either ship it and the trace names the cost, or send it back for one patch and one re-run that loops into the app again." width="880">
+</p>
+
+<p align="center"><sub><b>Fig. 01</b> · the whole demo in five boxes. Everything after the prompt is local, and the only branch that closes the loop is the one you take.</sub></p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## The five-beat loop
+
+<p align="center">
+  <img src="assets/loop.svg" alt="Diagram of the five-beat loop: prompt, generate, run, inspect, correct, drawn clockwise, with beat four marked as the skipped beat, and an arrow carrying the correction back in as the next prompt." width="880">
+</p>
+
+<p align="center"><sub><b>Fig. 02</b> · the loop runs clockwise. Beat 04 is where projects are won or quietly lost.</sub></p>
+
+The first three beats are the model's. The last two are yours, and no tool can do beat four for you, because the tool doesn't know what you meant. A model can tell you the code runs. Only you can tell it whether it does the right thing.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## What's on the page
 
 Six sections, one page:
@@ -59,6 +115,8 @@ Six sections, one page:
 
 No frameworks, no build step, no network calls, one page.
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## Screens
 
 <p align="center">
@@ -67,6 +125,8 @@ No frameworks, no build step, no network calls, one page.
 </p>
 
 <p align="center"><sub>Desktop and mobile. The layout is the same page at two widths.</sub></p>
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Run it locally
 
@@ -78,6 +138,8 @@ python3 -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## File structure
 
 ```
@@ -88,7 +150,10 @@ Then visit `http://localhost:8000`.
 ├── app.js                  the loop ring, scroll behaviour, and the four-build demo
 ├── assets/
 │   ├── og.png              1200x630 banner for link previews and this README
-│   └── favicon.svg
+│   ├── favicon.svg
+│   ├── loop.svg            Fig. 02, the five-beat loop
+│   ├── demo-flow.svg       Fig. 01, how the demo works
+│   └── divider.svg         the rule between sections in this README
 ├── fonts/                  Inter, a serif and a mono, self-hosted as woff2
 ├── screenshot/
 │   ├── demo.gif            the demo above, recorded from the live page
@@ -97,6 +162,16 @@ Then visit `http://localhost:8000`.
     └── og.html             the source used to render the banner
 ```
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## Credit
 
 Built by Omar Mostafa.
+
+<p align="center">
+  <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/"><b>Open the field guide →</b></a>
+</p>
+
+<p align="center">
+  <img alt="views" src="https://komarev.com/ghpvc/?username=omar-mostafa-eg&label=views&color=C8F751&style=flat-square">
+</p>
