@@ -167,7 +167,3 @@ Built by Omar Mostafa.
 <p align="center">
   <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/"><b>Open the field guide →</b></a>
 </p>
-
-<p align="center">
-  <img alt="views" src="https://komarev.com/ghpvc/?username=omar-mostafa-eg&label=views&color=C8F751&style=flat-square">
-</p>
