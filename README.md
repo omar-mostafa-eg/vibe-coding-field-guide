@@ -28,14 +28,9 @@
   &nbsp;·&nbsp; <a href="#run-it-locally">Run it locally</a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h3>5</h3><sub>beats in the loop</sub></td>
-    <td align="center" width="25%"><h3>4</h3><sub>builds to play with</sub></td>
-    <td align="center" width="25%"><h3>1</h3><sub>beat everyone skips</sub></td>
-    <td align="center" width="25%"><h3>0</h3><sub>dependencies</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/stats.svg" alt="At a glance: 5 beats in the loop, 4 builds to play with, 1 beat everyone skips, 0 dependencies." width="880">
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -153,6 +148,7 @@ Then visit `http://localhost:8000`.
 │   ├── favicon.svg
 │   ├── loop.svg            Fig. 02, the five-beat loop
 │   ├── demo-flow.svg       Fig. 01, how the demo works
+│   ├── stats.svg           the at-a-glance strip at the top of this README
 │   └── divider.svg         the rule between sections in this README
 ├── fonts/                  Inter, a serif and a mono, self-hosted as woff2
 ├── screenshot/
