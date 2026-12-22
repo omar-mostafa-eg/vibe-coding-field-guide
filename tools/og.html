@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OG banner</title>
+<link rel="stylesheet" href="../fonts.css">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { background: #08080B; color: #F4F1EA; font-family: 'Inter', sans-serif; letter-spacing: -.02em; position: relative; }
+  .glow-a { position: absolute; width: 820px; height: 700px; left: -220px; top: -340px;
+    background: radial-gradient(circle, rgba(155,140,255,.20), transparent 62%); }
+  .glow-b { position: absolute; width: 1000px; height: 820px; right: -300px; top: -200px;
+    background: radial-gradient(circle, rgba(200,247,81,.20), transparent 60%); }
+  .grid { position: absolute; inset: 0;
+    background-image: linear-gradient(to right, rgba(255,255,255,.05) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(760px 640px at 34% 44%, #000, transparent 76%);
+    -webkit-mask-image: radial-gradient(760px 640px at 34% 44%, #000, transparent 76%); }
+  .wrap { position: absolute; inset: 0; padding: 62px 0 54px 68px; display: flex; flex-direction: column; }
+  .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .28em;
+    text-transform: uppercase; color: #C8F751; display: flex; align-items: center; gap: 12px; }
+  .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: #C8F751; display: block; }
+  h1 { font-size: 84px; line-height: .96; letter-spacing: -.052em; font-weight: 600; margin-top: 30px; }
+  h1 em { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; color: #C8F751; letter-spacing: -.005em; }
+  .sub { margin-top: 26px; font-size: 22px; line-height: 1.45; color: #C3BFB6; max-width: 560px; letter-spacing: -.012em; }
+  .foot { margin-top: auto; }
+  .chips { display: flex; gap: 8px; }
+  .chips span { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em;
+    text-transform: uppercase; color: #807D88; border: 1px solid rgba(255,255,255,.13);
+    border-radius: 999px; padding: 8px 15px; white-space: nowrap; }
+  .chips span.on { color: #0A0A0C; background: #C8F751; border-color: #C8F751; font-weight: 500; }
+  .ring { position: absolute; right: 46px; top: 96px; width: 432px; height: 432px; color: #F4F1EA; }
+  .ring text { font-family: 'JetBrains Mono', monospace; }
+  .marks { opacity: .3; }
+</style>
+</head>
+<body>
+  <div class="glow-a"></div><div class="glow-b"></div><div class="grid"></div>
+  <svg class="ring" viewBox="0 0 560 560">
+    <g class="marks" stroke="currentColor" fill="none" stroke-width="1">
+      <path d="M18 34v-16h16M542 34v-16h-16M18 526v16h16M542 526v16h-16"/>
+    </g>
+    <circle cx="280" cy="280" r="238" fill="none" stroke="currentColor" stroke-width="1" opacity=".10" stroke-dasharray="1 7"/>
+    <circle cx="280" cy="280" r="190" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".26"/>
+    <circle cx="280" cy="280" r="190" fill="none" stroke="#C8F751" stroke-width="2.5" stroke-linecap="round"
+            stroke-dasharray="110 1084" transform="rotate(28 280 280)" opacity=".9"/>
+    <circle cx="280" cy="280" r="112" fill="none" stroke="currentColor" stroke-width="1" opacity=".16" stroke-dasharray="2 6"/>
+    <circle cx="280" cy="280" r="128" fill="url(#g)"/>
+    <defs><radialGradient id="g" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#C8F751" stop-opacity=".16"/><stop offset="1" stop-color="#C8F751" stop-opacity="0"/>
+    </radialGradient></defs>
+    <path d="M264 236l-10 6v14l10 6 10-6v-14z" fill="none" stroke="#C8F751" stroke-width="1.4"/>
+    <text x="280" y="288" text-anchor="middle" fill="#C8F751" font-size="13" letter-spacing="5">MODEL</text>
+    <line x1="248" y1="300" x2="312" y2="300" stroke="currentColor" opacity=".18"/>
+    <text x="280" y="320" text-anchor="middle" fill="#807D88" font-size="9" letter-spacing="1.4">READS · WRITES · RUNS</text>
+
+    <g>
+      <rect x="222" y="76" width="116" height="28" rx="14" fill="#0C0C11" stroke="rgba(255,255,255,.2)"/>
+      <text x="280" y="94.5" text-anchor="middle" fill="#C3BFB6" font-size="10.5" letter-spacing="1.3">01 PROMPT</text>
+      <rect x="402.7" y="207.3" width="116" height="28" rx="14" fill="#0C0C11" stroke="rgba(255,255,255,.2)"/>
+      <text x="460.7" y="225.8" text-anchor="middle" fill="#C3BFB6" font-size="10.5" letter-spacing="1.3">02 GENERATE</text>
+      <rect x="333.7" y="419.7" width="116" height="28" rx="14" fill="#0C0C11" stroke="rgba(255,255,255,.2)"/>
+      <text x="391.7" y="438.2" text-anchor="middle" fill="#C3BFB6" font-size="10.5" letter-spacing="1.3">03 RUN</text>
+      <rect x="110.3" y="419.7" width="116" height="28" rx="14" fill="rgba(255,106,77,.08)" stroke="rgba(255,106,77,.6)"/>
+      <text x="168.3" y="438.2" text-anchor="middle" fill="#FF8F78" font-size="10.5" letter-spacing="1.3">04 INSPECT</text>
+      <rect x="41.3" y="207.3" width="116" height="28" rx="14" fill="#0C0C11" stroke="rgba(255,255,255,.2)"/>
+      <text x="99.3" y="225.8" text-anchor="middle" fill="#C3BFB6" font-size="10.5" letter-spacing="1.3">05 CORRECT</text>
+    </g>
+  </svg>
+
+  <div class="wrap">
+    <div class="eyebrow"><i></i>Field guide · 2026</div>
+    <h1>Software you<br><em>describe</em>,<br>not type.</h1>
+    <p class="sub">The loop, the toolkit, and the beat everyone skips.</p>
+    <div class="foot">
+      <div class="chips">
+        <span class="on">01 prompt</span><span>02 generate</span><span>03 run</span><span>04 inspect</span><span>05 correct</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
