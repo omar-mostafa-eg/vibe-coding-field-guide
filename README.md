@@ -129,9 +129,11 @@ No frameworks, no build step, no network calls, one page.
 
 ## Built with AI
 
-This page was built with Google's AI tools, following the same workflow it describes: an idea, then the specs, then the interface, then the build, then testing what came back, then deploy.
+This page was built with Google's AI tools, and with a fair amount of me. The workflow was the one the page describes: an idea, the specs, the interface, the build, then testing what came back.
 
-Working on it was the loop itself. I described a section, the tools wrote the HTML, CSS and JavaScript, I opened the page and found what it got wrong, and sent it back until it held. Every build in the demo is real and runs offline, so the faults are real too: the calculator calculates, the timer counts, the palette generates.
+The tools wrote a lot of the HTML, CSS and JavaScript. I wrote the spec they worked from, decided what each section had to say, and read every build back. When the page got something wrong I found it, said what was wrong, and sent it back. That judgement is the part the tools can't supply, and it is the same point the page makes at beat four.
+
+Every build in the demo is real and runs offline, so the faults are real too: the calculator calculates, the timer counts, the palette generates.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
